@@ -1,0 +1,24 @@
+[
+  {
+    "id": "69f519c39c004a2492dd411b",
+    "touched": true,
+    "created": "2026-05-01T21:23:15.407Z",
+    "_class": "com.example.beans.Device",
+    "modified": "2026-05-01T21:23:15.553Z",
+    "_ETag": "69f519c39c004a2492dd4121",
+    "name": "PPW-CELL-01",
+    "status": "",
+    "primaryDevice": true,
+    "transformer": "work_cell",
+    "transformerClass": "WorkCell",
+    "protocol": "",
+    "manufacturer": "Flexxbotics",
+    "machineModel": "Flexxbotics",
+    "controller": "Flexxbotics",
+    "workCellId": "69f3c3d82daee68f6db6a667",
+    "monitoringEnabled": true,
+    "deprecated": false,
+    "metaData": {},
+    "pollingInterval": 2000
+  }
+]

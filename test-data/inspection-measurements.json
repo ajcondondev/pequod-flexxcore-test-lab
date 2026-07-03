@@ -1,0 +1,43 @@
+{
+  "part_number": "WWB-204",
+  "nominal_mm": 25.0,
+  "lower_tolerance_mm": 24.99,
+  "upper_tolerance_mm": 25.01,
+  "warning_high_mm": 25.006,
+  "warning_low_mm": 24.994,
+  "hard_stop_high_mm": 25.012,
+  "hard_stop_low_mm": 24.988,
+  "max_auto_correction_mm": 0.003,
+  "measurements": [
+    {
+      "serial": "WWB-204-0001",
+      "bore_mm": 25.002,
+      "expected_result": "PASS",
+      "expected_action": "NO_CORRECTION"
+    },
+    {
+      "serial": "WWB-204-0002",
+      "bore_mm": 25.008,
+      "expected_result": "PASS_DRIFT_HIGH",
+      "expected_action": "RECOMMEND_NEGATIVE_OFFSET"
+    },
+    {
+      "serial": "WWB-204-0003",
+      "bore_mm": 24.992,
+      "expected_result": "PASS_DRIFT_LOW",
+      "expected_action": "RECOMMEND_POSITIVE_OFFSET"
+    },
+    {
+      "serial": "WWB-204-0004",
+      "bore_mm": 25.013,
+      "expected_result": "FAIL_HIGH",
+      "expected_action": "STOP_ESCALATE"
+    },
+    {
+      "serial": "WWB-204-0005",
+      "bore_mm": 24.987,
+      "expected_result": "FAIL_LOW",
+      "expected_action": "STOP_ESCALATE"
+    }
+  ]
+}

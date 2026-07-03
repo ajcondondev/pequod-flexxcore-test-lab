@@ -1,0 +1,13 @@
+[
+  {
+    "id": "69f3c2d34f95f4841f593831",
+    "touched": true,
+    "created": "2026-04-30T21:00:03.057Z",
+    "_class": "com.example.beans.EquipmentDefinition",
+    "transformer": "work_cell",
+    "manufacturer": "Flexxbotics",
+    "machineModel": "Flexxbotics",
+    "controller": "Flexxbotics",
+    "type": "PLC"
+  }
+]
